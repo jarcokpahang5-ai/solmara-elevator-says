@@ -7,7 +7,7 @@ Pure Python 3 standard library only, deterministic, no network.
 
 import os
 
-LINE = "I go up and down all day, but the only thing I ever really lift is your mood \u2014 and occasionally your luggage."
+LINE = "I go up and down all day, but the only thing I truly lift is your mood \u2014 and, on a good day, your luggage too."
 
 def main():
     os.makedirs("/output", exist_ok=True)
